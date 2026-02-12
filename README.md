@@ -34,13 +34,13 @@ pip install einops fvcore tensorboard wandb
 dataset/cdd11/
 ├── train/
 │   ├── clear/gt/*.png      # 或 clear/*.png
-│   └── <degradation>/*.png
+│   └── cvc_degradation/*.png
 ├── val/                    # 也兼容 valid/
 │   ├── clear/gt/*.png
-│   └── <degradation>/*.png
+│   └── cvc_degradation/*.png
 └── test/
     ├── clear/gt/*.png
-    └── <degradation>/*.png
+    └── cvc_degradation/*.png
 ```
 
 注意事项：
